@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+  <defs>
+    <style>
+      .logo-text { 
+        font-family: 'Noto Serif JP', serif; 
+        font-size: 36px; 
+        font-weight: 500;
+        fill: #ffffff;
+      }
+      .logo-sub { 
+        font-family: 'Noto Sans JP', sans-serif; 
+        font-size: 12px; 
+        font-weight: 300;
+        fill: #cccccc;
+        letter-spacing: 2px;
+      }
+    </style>
+  </defs>
+  
+  <!-- メインテキスト -->
+  <text x="150" y="50" text-anchor="middle" class="logo-text">茶室さらら</text>
+  
+  <!-- サブテキスト -->
+  <text x="150" y="75" text-anchor="middle" class="logo-sub">KYOTO TEA ROOM</text>
+  
+  <!-- 装飾ライン -->
+  <line x1="50" y1="85" x2="110" y2="85" stroke="#888888" stroke-width="1"/>
+  <line x1="190" y1="85" x2="250" y2="85" stroke="#888888" stroke-width="1"/>
+</svg>
